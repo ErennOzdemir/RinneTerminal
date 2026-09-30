@@ -6,6 +6,7 @@ public class DummyTarget : MonoBehaviour, IDamageable
 {
     [SerializeField] private float health = 30f;
     [SerializeField] private float flashTime = 0.1f;
+    [SerializeField] private RoomEncounter room;
 
     private Renderer rend;
     private Color originalColor;
@@ -28,7 +29,13 @@ public class DummyTarget : MonoBehaviour, IDamageable
             flashUntil = Time.time + flashTime;
         }
 
-        if (health <= 0f) Destroy(gameObject);
+        if (health <= 0f)
+        {
+            if (room != null) room.NotifyEnemyDefeated(gameObject);
+            Destroy(gameObject);
+        }
+
+
     }
 
     private void Update()
