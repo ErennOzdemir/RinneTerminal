@@ -138,6 +138,7 @@ public class TerminalHack : MonoBehaviour
 
         isPlaying = false;
         if (hackPanel != null) hackPanel.SetActive(false);
+        if (promptText != null) promptText.text = "";
 
         if (success) OnSuccess();
         else OnFail();
