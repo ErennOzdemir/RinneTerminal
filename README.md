@@ -2,7 +2,7 @@
 
 An isometric action roguelite, built solo in Unity. This repository holds the first playable prototype of the core systems. All art is placeholder.
 
-**Demo video:** [https://drive.google.com/file/d/1rFrg1CA0oJEuxInDkDgXeSlPL1e-ALxu/view?usp=sharing]
+**Demo video:** https://drive.google.com/file/d/1rFrg1CA0oJEuxInDkDgXeSlPL1e-ALxu/view?usp=sharing
 
 ## What's in the prototype
 
