@@ -25,6 +25,22 @@ An isometric action roguelite, built solo in Unity. This repository holds the fi
 2. Open the project with Unity 6000.3 LTS.
 3. Open the scene `Sahne` and press Play.
 
+## Code structure
+
+| Script | Role |
+| --- | --- |
+| `PlayerMovement` | Rigidbody-based movement with acceleration/deceleration, isometric input, mouse aiming |
+| `DashAbility` | Dash with an invulnerability window, cooldown and a `CanDash` switch |
+| `WhipAttack` | Melee attack: windup, active time, cooldown (coroutine) and an `OverlapBox` hitbox |
+| `IDamageable` | Shared damage interface used by the whip, enemies and test targets |
+| `KoseFaresi` | Ambush enemy with a state machine: Lurking → Telegraphing → Lunging → Returning |
+| `RoomEncounter` | Tracks the enemies of a room and opens its doors when all are defeated |
+| `DoorController` | One door component, opened by `RoomEncounter`, `TerminalHack` or `DoorTriggerZone` |
+| `TerminalHack` | Timing minigame: stop the moving bar inside the green zone |
+| `DoorTriggerZone` | Opens doors when the player enters an area |
+| `CameraFollow` | Smoothed follow camera (`SmoothDamp`) |
+| `FinalChoiceTest` | Prototype of a final choice scene, used in a separate test scene |
+
 ## Status and known issues
 
 This is an early prototype, not a finished game.
