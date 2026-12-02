@@ -45,7 +45,6 @@ An isometric action roguelite, built solo in Unity. This repository holds the fi
 
 This is an early prototype, not a finished game.
 
-- The terminal timing minigame is still buggy.
 - Everything is placeholder: boxes for characters and walls, no final art or audio.
 
 ## Author
